@@ -8,9 +8,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    /* =========================================================
-       PALETĂ & VARIABILE PREMIUM (MODIFICĂ AICI CULORILE PRINCIPALE)
-       ========================================================= */
     :root {
       --bg-base: #07080b;
       --bg-spotlight-1: rgba(218, 174, 86, 0.18);
@@ -41,9 +38,7 @@
       --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -67,23 +62,11 @@
     }
 
     @keyframes fadeSlideUp {
-      from {
-        opacity: 0;
-        transform: translateY(10px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
-    /* =========================================================
-       ANTET & STATUS CONEXIUNE
-       ========================================================= */
-    .header {
-      text-align: center;
-      margin-bottom: 24px;
-    }
+    .header { text-align: center; margin-bottom: 24px; }
 
     .eyebrow {
       display: inline-block;
@@ -111,11 +94,7 @@
       color: transparent;
     }
 
-    .header p {
-      margin: 0;
-      color: var(--text-muted);
-      font-size: 0.94rem;
-    }
+    .header p { margin: 0; color: var(--text-muted); font-size: 0.94rem; }
 
     .status-pill {
       display: inline-flex;
@@ -139,19 +118,9 @@
       transition: background-color 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .dot.ok {
-      background: var(--success);
-      box-shadow: 0 0 10px rgba(52, 211, 153, 0.75);
-    }
+    .dot.ok { background: var(--success); box-shadow: 0 0 10px rgba(52, 211, 153, 0.75); }
+    .dot.err { background: var(--danger); box-shadow: 0 0 10px rgba(248, 113, 113, 0.75); }
 
-    .dot.err {
-      background: var(--danger);
-      box-shadow: 0 0 10px rgba(248, 113, 113, 0.75);
-    }
-
-    /* =========================================================
-       PANOURI / CARDURI
-       ========================================================= */
     .box {
       position: relative;
       background: var(--surface);
@@ -206,9 +175,7 @@
       transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
     }
 
-    input::placeholder {
-      color: rgba(159, 166, 182, 0.45);
-    }
+    input::placeholder { color: rgba(159, 166, 182, 0.45); }
 
     input:focus {
       outline: none;
@@ -217,14 +184,7 @@
       box-shadow: 0 0 0 3px var(--accent-soft);
     }
 
-    /* =========================================================
-       BUTOANE
-       ========================================================= */
-    .row-btns {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
+    .row-btns { display: flex; gap: 10px; flex-wrap: wrap; }
 
     button {
       flex: 1;
@@ -240,19 +200,9 @@
       transition: transform 0.14s ease, box-shadow 0.2s ease, filter 0.2s ease, opacity 0.2s ease;
     }
 
-    button:hover:not(:disabled) {
-      transform: translateY(-1px);
-      filter: brightness(1.05);
-    }
-
-    button:active:not(:disabled) {
-      transform: translateY(0) scale(0.985);
-    }
-
-    button:disabled {
-      opacity: 0.48;
-      cursor: not-allowed;
-    }
+    button:hover:not(:disabled) { transform: translateY(-1px); filter: brightness(1.05); }
+    button:active:not(:disabled) { transform: translateY(0) scale(0.985); }
+    button:disabled { opacity: 0.48; cursor: not-allowed; }
 
     .btn-primary {
       background: linear-gradient(135deg, var(--accent-bright) 0%, var(--accent) 55%, var(--accent-deep) 140%);
@@ -278,9 +228,6 @@
       border: 1px solid rgba(251, 191, 36, 0.35);
     }
 
-    /* =========================================================
-       MESEJE DE NOTIFICARE / EROARE
-       ========================================================= */
     .alert {
       display: none;
       padding: 12px 15px;
@@ -293,10 +240,7 @@
       backdrop-filter: blur(10px);
     }
 
-    .alert.show {
-      display: block;
-      animation: fadeSlideUp 0.25s ease both;
-    }
+    .alert.show { display: block; animation: fadeSlideUp 0.25s ease both; }
 
     .alert.err {
       background: rgba(248, 113, 113, 0.12);
@@ -310,9 +254,6 @@
       color: #a7f3d0;
     }
 
-    /* =========================================================
-       CARDUL DIGITAL VIP AL CLIENTULUI
-       ========================================================= */
     .card-view {
       display: none;
       border-color: var(--accent-border);
@@ -322,10 +263,7 @@
         var(--surface);
     }
 
-    .card-view.show {
-      display: block;
-      animation: fadeSlideUp 0.35s ease both;
-    }
+    .card-view.show { display: block; animation: fadeSlideUp 0.35s ease both; }
 
     .client-top {
       display: flex;
@@ -344,11 +282,7 @@
       color: var(--text-main) !important;
     }
 
-    .client-phone {
-      color: var(--text-muted);
-      font-size: 0.9rem;
-      margin-top: 2px;
-    }
+    .client-phone { color: var(--text-muted); font-size: 0.9rem; margin-top: 2px; }
 
     .badge {
       padding: 6px 12px;
@@ -425,11 +359,7 @@
       transform: translateY(-1px);
     }
 
-    .meta {
-      font-size: 0.82rem;
-      color: var(--text-muted);
-      margin-top: 6px;
-    }
+    .meta { font-size: 0.82rem; color: var(--text-muted); margin-top: 6px; }
 
     .barber-box {
       margin-top: 18px;
@@ -487,294 +417,3 @@
       <div class="meta" id="cardMeta"></div>
 
       <div class="barber-box">
-        <h2>Control Frizer (PIN)</h2>
-        <label for="pinInput">PIN frizer</label>
-        <input id="pinInput" type="password" inputmode="numeric" maxlength="10" placeholder="Introdu PIN-ul" />
-
-        <div class="row-btns">
-          <button id="btnAddStamp" class="btn-ok" type="button">+1 Bifă</button>
-          <button id="btnResetStamps" class="btn-reset" type="button">Resetează (0)</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    const API_URL = 'https://script.google.com/macros/s/AKfycbxuFfjjxxD6a65dMMmWXUlMqmA_P10_QQ2qsq9-sEIjf4HcBH68cNpAAWLdsWgCF0EWUA/exec';
-    const MAX_STAMPS = 10;
-
-    let currentClient = null;
-    let transportMode = 'fetch';
-
-    const elPrenume = document.getElementById('prenumeInput');
-    const elTelefon = document.getElementById('telefonInput');
-    const elPin = document.getElementById('pinInput');
-    const elBtnOpenCreate = document.getElementById('btnOpenOrCreate');
-    const elBtnSearchOnly = document.getElementById('btnSearchOnly');
-    const elBtnAddStamp = document.getElementById('btnAddStamp');
-    const elBtnResetStamps = document.getElementById('btnResetStamps');
-    const elAlert = document.getElementById('alertBox');
-    const elCardView = document.getElementById('cardView');
-    const elStatusDot = document.getElementById('statusDot');
-    const elStatusText = document.getElementById('statusText');
-
-    function showAlert(msg, type = 'err') {
-      elAlert.textContent = msg;
-      elAlert.className = 'alert show ' + (type === 'ok' ? 'ok' : 'err');
-    }
-
-    function clearAlert() {
-      elAlert.textContent = '';
-      elAlert.className = 'alert';
-    }
-
-    function setButtonsBusy(busy) {
-      elBtnOpenCreate.disabled = busy;
-      elBtnSearchOnly.disabled = busy;
-      elBtnAddStamp.disabled = busy;
-      elBtnResetStamps.disabled = busy;
-    }
-
-    function buildUrl(paramsObj, extraParams = {}) {
-      const url = new URL(API_URL);
-      Object.entries(paramsObj).forEach(([k, v]) => {
-        if (v !== undefined && v !== null && String(v) !== '') {
-          url.searchParams.set(k, String(v));
-        }
-      });
-      Object.entries(extraParams).forEach(([k, v]) => {
-        if (v !== undefined && v !== null && String(v) !== '') {
-          url.searchParams.set(k, String(v));
-        }
-      });
-      return url.toString();
-    }
-
-    function callViaFetch(paramsObj) {
-      return fetch(buildUrl(paramsObj), { method: 'GET' })
-        .then(async (res) => {
-          const text = await res.text();
-          if (!res.ok) {
-            throw new Error('HTTP ' + res.status + ': ' + text.slice(0, 200));
-          }
-          try {
-            return JSON.parse(text);
-          } catch (e) {
-            throw new Error('Răspuns non-JSON de la server: ' + text.slice(0, 200));
-          }
-        });
-    }
-
-    function callViaJsonp(paramsObj) {
-      return new Promise((resolve, reject) => {
-        const cbName = '__cb_' + Date.now() + '_' + Math.floor(Math.random() * 100000);
-        const script = document.createElement('script');
-        let finished = false;
-
-        const cleanup = () => {
-          if (finished) return;
-          finished = true;
-          clearTimeout(timer);
-          try { delete window[cbName]; } catch (e) { window[cbName] = undefined; }
-          if (script.parentNode) script.parentNode.removeChild(script);
-        };
-
-        const timer = setTimeout(() => {
-          cleanup();
-          reject(new Error('Timeout la conectarea JSONP cu serverul.'));
-        }, 12000);
-
-        window[cbName] = (data) => {
-          cleanup();
-          resolve(data);
-        };
-
-        script.onerror = () => {
-          cleanup();
-          reject(new Error('Conexiunea către server a fost blocată sau indisponibilă.'));
-        };
-
-        script.src = buildUrl(paramsObj, { callback: cbName });
-        document.body.appendChild(script);
-      });
-    }
-
-    async function callApi(paramsObj) {
-      let data;
-
-      if (transportMode === 'fetch') {
-        try {
-          data = await callViaFetch(paramsObj);
-        } catch (err) {
-          transportMode = 'jsonp';
-          data = await callViaJsonp(paramsObj);
-        }
-      } else {
-        data = await callViaJsonp(paramsObj);
-      }
-
-      if (!data || data.ok === false) {
-        throw new Error((data && data.error) ? data.error : 'Eroare necunoscută de la server.');
-      }
-
-      return data;
-    }
-
-    function renderCard(client) {
-      currentClient = client;
-      const stamps = Math.max(0, Number(client.bife || 0));
-
-      document.getElementById('cardName').textContent = client.prenume || 'Client';
-      document.getElementById('cardPhone').textContent = 'Telefon: ' + (client.telefon || '—');
-
-      const badge = document.getElementById('cardBadge');
-      if (stamps >= MAX_STAMPS) {
-        badge.textContent = 'CADOU ACTIV (' + stamps + '/10)';
-        badge.className = 'badge reward';
-      } else {
-        badge.textContent = stamps + ' / ' + MAX_STAMPS + ' bife';
-        badge.className = 'badge';
-      }
-
-      const pct = Math.min(100, (stamps / MAX_STAMPS) * 100);
-      document.getElementById('progressFill').style.width = pct + '%';
-
-      const grid = document.getElementById('stampsGrid');
-      grid.innerHTML = '';
-      for (let i = 1; i <= MAX_STAMPS; i++) {
-        const div = document.createElement('div');
-        const isFilled = i <= stamps;
-        const isGiftSlot = i === MAX_STAMPS;
-        div.className = 'stamp' + (isFilled ? ' filled' : '') + (isGiftSlot ? ' gift-slot' : '');
-        if (isFilled) {
-          div.innerHTML = '✓<span style="font-size:0.7rem">#' + i + '</span>';
-        } else if (isGiftSlot) {
-          div.innerHTML = '🎁<span style="font-size:0.68rem">CADOU</span>';
-        } else {
-          div.innerHTML = '#' + i;
-        }
-        grid.appendChild(div);
-      }
-
-      const rewardText = stamps >= MAX_STAMPS
-        ? ' • Următoarea tunsoare este CADOU!'
-        : (' • Mai lipsesc ' + Math.max(0, MAX_STAMPS - stamps) + ' vizite până la cadou.');
-
-      document.getElementById('cardMeta').textContent =
-        'ID: ' + (client.id || '—') +
-        ' • Ultima vizită: ' + (client.ultima_vizita || '—') +
-        rewardText;
-
-      elCardView.classList.add('show');
-    }
-
-    async function handleSearchOnly() {
-      clearAlert();
-      const telefon = elTelefon.value.trim();
-      if (!telefon) {
-        showAlert('Introdu numărul de telefon pentru a căuta cardul.');
-        return;
-      }
-
-      setButtonsBusy(true);
-      try {
-        const data = await callApi({ action: 'get', telefon });
-        renderCard(data.client);
-        showAlert('Cardul a fost încărcat.', 'ok');
-      } catch (err) {
-        showAlert(err.message || String(err), 'err');
-      } finally {
-        setButtonsBusy(false);
-      }
-    }
-
-    async function handleOpenOrCreate() {
-      clearAlert();
-      const prenume = elPrenume.value.trim();
-      const telefon = elTelefon.value.trim();
-
-      if (!telefon) {
-        showAlert('Te rugăm să introduci numărul de telefon.');
-        return;
-      }
-
-      setButtonsBusy(true);
-      try {
-        if (!prenume) {
-          const got = await callApi({ action: 'get', telefon });
-          renderCard(got.client);
-          showAlert('Cardul existent a fost deschis.', 'ok');
-          return;
-        }
-
-        const reg = await callApi({ action: 'register', prenume, telefon });
-        renderCard(reg.client);
-        if (reg.alreadyExists) {
-          showAlert('Cardul exista deja pentru acest număr — l-am deschis.', 'ok');
-        } else {
-          showAlert('Card nou creat cu succes!', 'ok');
-        }
-      } catch (err) {
-        showAlert(err.message || String(err), 'err');
-      } finally {
-        setButtonsBusy(false);
-      }
-    }
-
-    async function handleStamp(mode) {
-      clearAlert();
-      const phone = (currentClient && currentClient.telefon) || elTelefon.value.trim();
-      const pin = elPin.value.trim();
-
-      if (!phone) {
-        showAlert('Deschide mai întâi cardul clientului.');
-        return;
-      }
-      if (!pin) {
-        showAlert('Introdu PIN-ul frizerului.');
-        return;
-      }
-
-      setButtonsBusy(true);
-      try {
-        const data = await callApi({
-          action: 'stamp',
-          telefon: phone,
-          pin: pin,
-          mode: mode
-        });
-        renderCard(data.client);
-        showAlert(
-          mode === 'reset'
-            ? 'Bifele au fost resetate la 0.'
-            : (data.freeHaircutReady ? 'Bifă adăugată! Clientul are tunsoarea cadou!' : 'Bifă adăugată (+1).'),
-          'ok'
-        );
-      } catch (err) {
-        showAlert(err.message || String(err), 'err');
-      } finally {
-        setButtonsBusy(false);
-      }
-    }
-
-    async function checkPing() {
-      try {
-        await callApi({ action: 'ping' });
-        elStatusDot.className = 'dot ok';
-        elStatusText.textContent = 'Server conectat';
-      } catch (err) {
-        elStatusDot.className = 'dot err';
-        elStatusText.textContent = 'Eroare conexiune server';
-        showAlert('Verificare ping eșuată: ' + (err.message || String(err)), 'err');
-      }
-    }
-
-    elBtnOpenCreate.addEventListener('click', handleOpenOrCreate);
-    elBtnSearchOnly.addEventListener('click', handleSearchOnly);
-    elBtnAddStamp.addEventListener('click', () => handleStamp('add'));
-    elBtnResetStamps.addEventListener('click', () => handleStamp('reset'));
-
-    checkPing();
-  </script>
-</body>
-</html>
